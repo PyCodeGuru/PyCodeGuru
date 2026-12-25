@@ -1,31 +1,23 @@
-# Hi, I'm PyCodeGuru
+# Hi, I'm PyGuru 👋
 
-**EDA Verification Automation · Python Engineering · AI Agent Evaluation**
+🔬 **Product Verification Engineer** · **EDA** · **AI agent evaluation**
 
-I build deterministic, evidence-backed engineering tools and AI-assisted workflows that turn messy verification and learning loops into reproducible software.
+When an AI agent says “all tests passed,” I want to see the command, the exit code, and the log. I build Python tools to check that evidence and catch regressions.
 
----
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-075985?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2355AB?style=flat-square&logo=githubactions&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-344154?style=flat-square&logo=opentelemetry&logoColor=white)
 
-## Core Focus
+## Start Here
 
-- **AI Agent Evaluation & Verification Methodology**: Claim-vs-evidence auditing, deterministic evaluators, OpenTelemetry trace ingestion, and regression diffing.
-- **EDA Verification Automation (Open & Synthetic Suites)**: Reproducible simulation/lint check pipelines, structured triage reports, and verification harnesses built on open and synthetic datasets.
-- **Reliable Python Engineering**: Clean `src/` packaging, zero-bloat CLIs, `pytest` coverage, and read-only CI matrices.
+- 🔎 **[Agent Evaluation Harness](https://github.com/PyCodeGuru/agent-evaluation-harness)** · Check agent claims against execution traces. [Try the demo](https://cheng-dev.loc.cc/agent-evaluation-harness/)
+- 📄 **[x2doc](https://github.com/PyCodeGuru/x2doc)** · Save X posts as Markdown and PDF with their images.
+- 🧪 **[Project Lab](https://github.com/PyCodeGuru/project-lab)** · Explore open-source code through small, repeatable experiments.
 
----
+## Writing
 
-## Featured Projects
+I write in Chinese at [The Journey of PyGuru](https://cheng-dev.loc.cc/).
 
-| Project | Focus | Highlights |
-| --- | --- | --- |
-| [`agent-evaluation-harness`](https://github.com/PyCodeGuru/agent-evaluation-harness) | AI Agent Evaluation · Synthetic EDA Suite | **`v1.0.0`** — 5-point reviewability scorecard, `claim_contradicts_evidence` chronological check, OTel span ingestion, `aeh diff` regression gate, HTML reports, Python 3.11+3.12 CI, and browser prototype. |
-| [`x2doc`](https://github.com/PyCodeGuru/x2doc) | Python Engineering · Automation | CLI tool converting web/X links into clean local Markdown, PDF, and image assets (`src/` + `tests/` + `pyproject.toml`). |
-| [`project-lab`](https://github.com/PyCodeGuru/project-lab) | Open-Source Deep Dives | Structured engineering lab for open-source code reading, minimal reproductions, and controlled experiments. |
-
----
-
-## Engineering Principles
-
-1. **Evidence over claims** — "It passes" is not verification; commands, exit codes, and artifacts are.
-2. **Small, testable, reproducible** — Prefer zero-bloat Python packages with deterministic tests and CI.
-3. **Strict data boundaries** — All public repositories use open or 100% synthetic data only.
+- [Python 第一课](https://cheng-dev.loc.cc/2024/09/27/Python第一课/)
+- [十分钟学会 Markdown 语法](https://cheng-dev.loc.cc/2024/09/24/十分钟学会Markdown语法/)
